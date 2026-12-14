@@ -10,6 +10,7 @@ itemcategory.experimental = Experimental
 itemcategory.customizable = Personalizable
 
 subcategory.benches.name = Bancos de Trabajo
+subcategory.blueprints.name = Planos
 subcategory.doors.name = Puertas
 subcategory.windows.name = Ventanas
 subcategory.furniture.name = Muebles
@@ -26,6 +27,7 @@ subcategory.weapons.name = Armas
 subcategory.projectiles.name = Proyectiles
 subcategory.food.name = Comida
 subcategory.utilities.name = Utilidades
+subcategory.tasks.name = Misiones
 subcategory.notes.name = Notas
 subcategory.loot.name = Cajas de Botín
 subcategory.dispensers.name = Dispensadores
@@ -42,4 +44,5 @@ subcategory.pinwheels.name = Molinillos
 
 # === item qualities ===
 
+quality.blueprint = Plano
 quality.task = Tarea

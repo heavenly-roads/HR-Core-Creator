@@ -10,6 +10,7 @@ itemcategory.experimental = Experimental
 itemcategory.customizable = Customizable
 
 subcategory.benches.name = Benches
+subcategory.blueprints.name = Blueprints
 subcategory.doors.name = Doors
 subcategory.windows.name = Windows
 subcategory.furniture.name = Furniture
@@ -26,6 +27,7 @@ subcategory.weapons.name = Weapons
 subcategory.projectiles.name = Projectiles
 subcategory.food.name = Food
 subcategory.utilities.name = Utilities
+subcategory.tasks.name = Tasks
 subcategory.notes.name = Notes
 subcategory.loot.name = Loot Containers
 subcategory.dispensers.name = Dispensers
@@ -42,4 +44,5 @@ subcategory.pinwheels.name = Pinwheels
 
 # === item qualities ===
 
+quality.blueprint = Blueprint
 quality.task = Task

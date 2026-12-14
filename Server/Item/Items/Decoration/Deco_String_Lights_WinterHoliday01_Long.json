@@ -1,0 +1,18 @@
+{
+  "Icon": "Icons/ItemsGenerated/Deco_String_Lights_WinterHoliday01_Long.png",
+  "IconProperties": {
+    "Scale": 0.11999999731779099,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      -158,
+      30
+    ]
+  },
+  "Model": "Items/Lights/String_Lights_WinterHoliday_Long.blockymodel",
+  "Parent": "Deco_String_Lights_WinterHoliday01_Short",
+  "Quality": "Developer"
+}

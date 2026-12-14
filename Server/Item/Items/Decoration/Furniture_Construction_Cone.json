@@ -47,7 +47,8 @@
   },
   "ItemSoundSetId": "ISS_Default",
   "TranslationProperties": {
-    "Name": "server.Deco_Construction_Cone.name"
+    "Name": "server.Deco_Construction_Cone.name",
+    "Description": "server.Decoration_Generic.description"
   },
   "Categories": [
     "HR_CoreCreator.Decoration"

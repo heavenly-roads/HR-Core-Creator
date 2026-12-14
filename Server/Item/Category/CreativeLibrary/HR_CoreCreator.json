@@ -163,16 +163,28 @@
           "Description": ""
         },
         {
+          "Name": "categories.subcategory.projectiles.name",
+          "Description": "",
+          "Order": 3,
+          "Id": "Projectiles"
+        },
+        {
           "Name": "categories.subcategory.food.name",
           "Id": "Food",
           "Order": 4,
           "Description": ""
         },
         {
-          "Name": "categories.subcategory.projectiles.name",
-          "Description": "",
-          "Order": 3,
-          "Id": "Projectiles"
+          "Order": 5,
+          "Id": "Blueprints",
+          "Name": "categories.subcategory.blueprints.name",
+          "Description": ""
+        },
+        {
+          "Name": "categories.subcategory.tasks.name",
+          "Id": "Tasks",
+          "Order": 6,
+          "Description": ""
         }
       ]
     },

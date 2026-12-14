@@ -140,9 +140,8 @@
       "StartDelay": 2
     }
   ],
-  "CullDistance": 256,
-  "BoundingRadius": 128,
-  "$Comment": "Purple+Red. Not looping because of the different spawner life times. ",
+  "CullDistance": 500,
+  "BoundingRadius": 256,
   "IsImportant": true,
   "LifeSpan": 20
 }

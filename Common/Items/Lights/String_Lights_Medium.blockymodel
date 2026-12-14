@@ -40,8 +40,8 @@
               },
               "right": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "front": {
                 "offset": {"x": 0, "y": 0},
@@ -50,8 +50,8 @@
               },
               "left": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "top": {
                 "offset": {"x": 0, "y": 0},
@@ -91,8 +91,8 @@
               },
               "right": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "front": {
                 "offset": {"x": 0, "y": 0},
@@ -101,8 +101,8 @@
               },
               "left": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "top": {
                 "offset": {"x": 0, "y": 0},
@@ -142,8 +142,8 @@
               },
               "right": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "front": {
                 "offset": {"x": 0, "y": 0},
@@ -152,8 +152,8 @@
               },
               "left": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "top": {
                 "offset": {"x": 0, "y": 0},
@@ -193,8 +193,8 @@
               },
               "right": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "front": {
                 "offset": {"x": 0, "y": 0},
@@ -203,8 +203,8 @@
               },
               "left": {
                 "offset": {"x": 0, "y": 2},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "top": {
                 "offset": {"x": 0, "y": 0},
@@ -226,7 +226,7 @@
         {
           "id": "6",
           "name": "bulb3",
-          "position": {"x": 201.63551, "y": -16.40982, "z": 0},
+          "position": {"x": 203.58425, "y": -15.95992, "z": 0},
           "orientation": {"x": 0, "y": 0, "z": 0.1132, "w": 0.99357},
           "shape": {
             "type": "box",
@@ -437,7 +437,7 @@
           "id": "10",
           "name": "bulb6",
           "position": {"x": 172.8, "y": -20.5, "z": 0},
-          "orientation": {"x": -0.04362, "y": 0.99905, "z": 0, "w": 0},
+          "orientation": {"x": 0.04362, "y": -0.99905, "z": 0, "w": 0},
           "shape": {
             "type": "box",
             "offset": {"x": 0, "y": 5, "z": 0},
@@ -647,7 +647,7 @@
           "id": "14",
           "name": "bulb5",
           "position": {"x": 139.8, "y": -23.1, "z": 0},
-          "orientation": {"x": -0.04362, "y": 0.99905, "z": 0, "w": 0},
+          "orientation": {"x": 0.04362, "y": -0.99905, "z": 0, "w": 0},
           "shape": {
             "type": "box",
             "offset": {"x": 0, "y": 5, "z": 0},
